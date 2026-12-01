@@ -1,0 +1,53 @@
+
+#dashboard.dashboard{max-width:1050px;padding-top:32px}
+#dashboard .dashboard-heading{border:0;padding-bottom:0;align-items:center}
+#dashboard .dashboard-heading h1{font-size:clamp(34px,4vw,44px)}
+#dashboard .dashboard-heading .eyebrow,#dashboard .directory-heading .eyebrow{display:none}
+#dashboard .dashboard-actions{gap:10px}
+#dashboard #export-projects{min-height:36px;background:#f5f5f7;border:0;font-size:11px}
+#dashboard .stats-grid{display:flex;gap:0;margin:25px 0 33px;border:1px solid #e5e5e7;border-radius:13px;overflow:hidden}
+#dashboard .stat{min-height:0;flex:1;display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:9px;padding:15px 19px;border-radius:0;background:white;border-right:1px solid #e5e5e7}
+#dashboard .stat:last-child{border-right:0}
+#dashboard .stat span{font-size:11px;letter-spacing:0;text-transform:none}
+#dashboard .stat strong{font-size:20px}
+#dashboard .directory-heading{margin-bottom:16px}
+#dashboard .directory-heading h2{font-size:20px}
+#dashboard #new-project{min-height:42px}
+#dashboard .dashboard-toolbar{display:flex;align-items:flex-end;gap:10px;margin-bottom:13px}
+#dashboard .dashboard-toolbar .admin-search{flex:1 1 280px}
+#dashboard .dashboard-toolbar .select-label{flex:0 1 160px}
+#dashboard .dashboard-toolbar input,#dashboard .dashboard-toolbar select{min-height:42px;border-color:#e5e5e7;border-radius:10px}
+#dashboard .admin-project-row{grid-template-columns:minmax(0,1fr) minmax(90px,135px) auto;padding:18px 0;gap:15px}
+#dashboard .admin-project-info{grid-template-columns:1fr}
+#dashboard .admin-project-info .row-index{display:none}
+#dashboard .admin-project-info h3{font-size:17px}
+#dashboard .admin-project-info p{grid-column:1;margin-top:4px}
+#dashboard .pill{border-radius:6px}
+#dashboard .row-action{min-height:36px;min-width:35px;padding:8px 10px;border:0;border-radius:9px;background:transparent;color:#6e6e73}
+#dashboard .row-action:first-child{background:#f5f5f7;color:#1d1d1f;font-weight:600}
+#dashboard .row-action:hover{background:#f5f5f7}
+#dashboard .row-action.delete{border:0;color:#c14940}
+#dashboard .list-footer span:last-child{display:none}
+#project-editor .dialog-heading h2{font-size:29px}
+#project-editor .dialog-heading .eyebrow{display:none}
+#project-editor .field{margin-bottom:18px}
+#project-editor .field input,#project-editor .field textarea,#project-editor .field select{border-radius:10px}
+#project-editor .check-card{padding:14px}
+@media(max-width:760px){
+#dashboard .dashboard-toolbar{flex-wrap:wrap}
+#dashboard .dashboard-toolbar .admin-search{flex-basis:100%}
+#dashboard .dashboard-toolbar .select-label{flex:1 1 calc(50% - 5px)}
+#dashboard .admin-project-row{grid-template-columns:minmax(0,1fr) auto}
+#dashboard .admin-project-info{grid-column:1;grid-row:1}
+#dashboard .row-meta{grid-column:1;grid-row:2;padding:0}
+#dashboard .row-actions{grid-column:2;grid-row:1/span 2}
+}
+@media(max-width:560px){
+#dashboard .stats-grid{margin:20px 0 26px}
+#dashboard .stat{min-width:0;padding:12px 9px;flex-direction:column-reverse;align-items:flex-start;gap:5px}
+#dashboard .stat strong{font-size:21px}
+#dashboard .stat span{font-size:9px}
+#dashboard .admin-project-row{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+#dashboard .row-actions{padding:0;justify-content:flex-start}
+#project-editor.editor-dialog{width:100vw;border-radius:0}
+}

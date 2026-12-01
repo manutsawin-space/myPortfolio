@@ -1,0 +1,46 @@
+
+/* Clear, touch-friendly project actions. */
+#dashboard .row-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}
+#dashboard .row-action{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;min-width:68px;padding:9px 13px;font-size:12px;line-height:1.2;font-weight:600;white-space:nowrap;border:1px solid #dedee2;border-radius:10px;background:#fff;color:#1d1d1f;opacity:1}
+#dashboard .row-action:first-child{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
+#dashboard .row-action:nth-child(2){background:#f5f5f7;border-color:#e5e5e7;color:#1d1d1f}
+#dashboard .row-action:nth-child(3){background:#fff;border-color:#d2d2d7;color:#0066cc}
+#dashboard .row-action.delete{background:#fff5f4;color:#b42318;border:1px solid #f2d5d2}
+#dashboard .row-action:hover{filter:brightness(.96)}
+#dashboard .row-action:focus-visible{outline:3px solid #0071e3;outline-offset:2px}
+#dashboard .row-action:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:760px){
+ #dashboard .admin-project-row{grid-template-columns:minmax(0,1fr);gap:10px}
+ #dashboard .admin-project-info,#dashboard .row-meta,#dashboard .row-actions{grid-column:1;grid-row:auto}
+ #dashboard .row-actions{justify-content:flex-start;gap:7px}
+}
+@media(max-width:560px){
+ #dashboard .row-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ #dashboard .row-action{width:100%;min-height:44px;font-size:13px}
+}
+
+/* Match the public portfolio's light Apple design. */
+:root{--paper:#fff;--ink:#1d1d1f;--muted:#6e6e73;--line:#e5e5e7;--surface:#f5f5f7;--accent:#0071e3}
+html,body{background:#fff!important;color:var(--ink)!important}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Noto Sans Thai","Helvetica Neue",Arial,sans-serif!important;-webkit-font-smoothing:antialiased}
+.workspace-header{position:sticky!important;top:0;z-index:30;min-height:92px!important;height:auto!important;background:rgba(255,255,255,.88)!important;border-color:var(--line)!important;-webkit-backdrop-filter:blur(20px) saturate(1.35);backdrop-filter:blur(20px) saturate(1.35)}
+.workspace-header .brand{font-size:clamp(24px,2.8vw,32px)!important;letter-spacing:-.055em!important}
+.back-link{border:1px solid #d2d2d7!important;border-radius:999px!important;padding:9px 14px!important;background:#fff!important;text-decoration:none!important}
+.login-layout{min-height:calc(100svh - 92px)!important}
+.login-copy{border:1px solid var(--line)!important;border-radius:22px!important;background:#fff!important;box-shadow:0 24px 70px rgba(0,0,0,.065)!important;animation:admin-rise .62s cubic-bezier(.22,1,.36,1) both}
+.google-button,.button.primary{border-radius:999px!important;background:#1d1d1f!important;border-color:#1d1d1f!important;color:#fff!important}
+.dashboard{animation:admin-rise .55s cubic-bezier(.22,1,.36,1) both}
+.stats-grid,.dashboard-toolbar,.admin-project-row{background:#fff!important}
+.admin-project-row{border-radius:15px!important;transition:transform .2s,box-shadow .2s,border-color .2s!important}
+.admin-project-row:hover{transform:translateY(-2px);border-color:#cfcfd3!important;box-shadow:0 12px 34px rgba(0,0,0,.055)}
+.button,.row-action{border-radius:999px!important;transition:transform .18s,filter .18s,background .18s!important}
+.button:hover:not(:disabled),.row-action:hover:not(:disabled){transform:translateY(-1px)}
+.editor-dialog,.confirm-dialog{border-radius:22px!important;box-shadow:0 30px 90px rgba(0,0,0,.18)!important}
+.editor-dialog::backdrop,.confirm-dialog::backdrop{background:rgba(0,0,0,.22)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.field input,.field textarea,.field select,.check-card{border-radius:12px!important}
+@keyframes admin-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}}
+
+
+#dashboard .row-action.refresh-preview{background:#f0f7ff;border-color:#d7e9ff;color:#0066cc}
+#dashboard #refresh-previews{background:#f5f5f7;border:1px solid #e5e5e7;color:#1d1d1f;min-height:36px;font-size:11px}
