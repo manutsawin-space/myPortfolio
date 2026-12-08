@@ -4,6 +4,8 @@ My personal website for sharing the software projects I build as a Software Engi
 
 **[Visit the portfolio](https://manutsawin.vercel.app/)**
 
+[![Portfolio site preview](src/assets/social-preview-v2.png)](https://manutsawin.vercel.app/)
+
 ## What you'll find
 
 - **Projects:** My software engineering work in one place.
